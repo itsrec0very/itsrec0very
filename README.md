@@ -3,7 +3,6 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 Localization Specialist
 
-* 🌍  I'm based in Moscow
 * ✉️  You can contact me at [itsrec0v@gmail.com](mailto:itsrec0v@gmail.com)
 * 👥  I'm looking to collaborate on interesting projects
 
